@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.liuninstaller.LiUninstaller</id>
+  <name>LiUninstaller</name>
+  <summary>Uninstall Debian packages and review leftover files</summary>
+  <developer id="io.github.liuninstaller">
+    <name>LiUninstaller Team</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <url type="homepage">https://example.invalid/liuninstaller</url>
+  <launchable type="desktop-id">io.github.liuninstaller.LiUninstaller.desktop</launchable>
+  <description>
+    <p>LiUninstaller lists installed graphical applications, removes selected Debian packages through apt, and scans common configuration and cache locations for leftovers.</p>
+  </description>
+  <content_rating type="oars-1.1" />
+</component>

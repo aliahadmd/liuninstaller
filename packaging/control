@@ -1,0 +1,11 @@
+Package: liuninstaller
+Version: 0.1.0
+Section: admin
+Priority: optional
+Architecture: all
+Maintainer: LiUninstaller Team <maintainer@example.com>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, apt, dpkg, hicolor-icon-theme, polkitd | policykit-1
+Description: Graphical uninstaller for Debian and Ubuntu
+ LiUninstaller lists installed graphical applications, removes selected
+ Debian packages through apt, and scans common configuration and cache
+ locations for leftovers that the user can review before deletion.

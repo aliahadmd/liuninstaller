@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=LiUninstaller
+GenericName=Software Uninstaller
+Comment=Uninstall Debian packages and review leftover files
+Exec=liuninstaller
+Icon=liuninstaller
+Terminal=false
+Categories=Settings;PackageManager;GTK;
+Keywords=uninstall;remove;apt;dpkg;debian;ubuntu;
+StartupNotify=true
